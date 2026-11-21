@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanprojectiles",
+  "version": "${version}",
+  "name": "Clean Projectiles",
+  "description": "Blazes can't shoot fire charges, and arrows and snowballs are never rendered.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": ["cleanprojectiles.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
