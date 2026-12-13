@@ -1,1 +1,5 @@
-No arrows, fireballs and snowballs
+No Arrows from bows
+No fireball from blazes
+No snowballs from mobs
+
+
